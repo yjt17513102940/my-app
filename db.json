@@ -1,0 +1,164 @@
+{
+  "user": [
+    {
+      "id": "2",
+      "username": "李四",
+      "Administrat": "公司管理员",
+      "flag": true,
+      "age": 18
+    },
+    {
+      "id": "3",
+      "username": "王五",
+      "Administrat": "普通用户",
+      "flag": true,
+      "age": 18
+    },
+    {
+      "id": "4",
+      "username": "赵六",
+      "Administrat": "部门管理员",
+      "flag": false,
+      "age": 18
+    },
+    {
+      "id": "d14a",
+      "Administrat": "公司管理员",
+      "username": "张正康",
+      "flag": true,
+      "age": 39
+    },
+    {
+      "id": "8353",
+      "Administrat": "普通管理员",
+      "username": "老张张",
+      "flag": false,
+      "age": 13
+    },
+    {
+      "id": "3cc8",
+      "Administrat": "部门管理员",
+      "username": "你猜",
+      "flag": false,
+      "age": 23
+    },
+    {
+      "id": "2125",
+      "Administrat": "公司管理员",
+      "username": "艾师傅",
+      "flag": false,
+      "age": 55
+    }
+  ],
+  "flagSelect": [
+    {
+      "id": "1",
+      "Administrat": "超级管理员"
+    },
+    {
+      "id": "2",
+      "Administrat": "公司管理员"
+    },
+    {
+      "id": "3",
+      "Administrat": "普通管理员"
+    },
+    {
+      "id": "4",
+      "Administrat": "部门管理员"
+    }
+  ],
+  "Coursescheduling": [
+    {
+      "id": "1",
+      "curricula": "选课1",
+      "Year": "2021-2022学年",
+      "Semester": "2021-2022第一学期",
+      "Course": "高一年级全部班级",
+      "Time": "2021-09-01 8:00--2022-09-10 18:00",
+      "Status": "未发布"
+    },
+    {
+      "id": "2",
+      "curricula": "选课2",
+      "Year": "2021-2022学年",
+      "Semester": "2021-2022第一学期",
+      "Course": "高三年级全部班级",
+      "Time": "2021-09-01 8:00--2022-09-10 18:00",
+      "Status": "未开始"
+    },
+    {
+      "id": "3",
+      "curricula": "选课3",
+      "Year": "2021-2022学年",
+      "Semester": "2021-2022第一学期",
+      "Course": "高四年级全部班级",
+      "Time": "2021-09-01 8:00--2022-09-10 18:00",
+      "Status": "进行中"
+    },
+    {
+      "id": "4",
+      "curricula": "选课3",
+      "Year": "2021-2022学年",
+      "Semester": "2021-2022第一学期",
+      "Course": "高二年级全部班级",
+      "Time": "2021-09-01 8:00--2022-09-10 18:00",
+      "Status": "已完成"
+    },
+    {
+      "id": "5",
+      "curricula": "选课4",
+      "Year": "2021-2022学年",
+      "Semester": "2021-2022第一学期",
+      "Course": "高一年级全部班级",
+      "Time": "2021-09-01 8:00--2022-09-10 18:00",
+      "Status": "已完成"
+    },
+    {
+      "id": "6",
+      "curricula": "选课5",
+      "Year": "2021-2022学年",
+      "Semester": "2021-2022第一学期",
+      "Course": "高一年级全部班级",
+      "Time": "2021-09-01 8:00--2022-09-10 18:00",
+      "Status": "未开始"
+    }
+  ],
+  "register": [
+    {
+      "id": "d8eb",
+      "username": "张三",
+      "password": "666666",
+      "code": "9576"
+    },
+    {
+      "id": "2610",
+      "username": "李四",
+      "password": "888888",
+      "code": "6246"
+    }
+  ],
+  "schoolData": {
+    "totalCount": 5000,
+    "tableData": [
+      {
+        "rank": 1,
+        "person": 446,
+        "satisfaction": "98%",
+        "rate": "96%",
+        "count": 401
+      },
+      {
+        "rank": 1,
+        "person": 446,
+        "satisfaction": "98%",
+        "rate": "96%",
+        "count": 401
+      }
+    ],
+    "classAttendance": {
+      "line1": [500, 300, 400, 200, 350, 500, 450, 300, 400, 600],
+      "line2": [300, 100, 200, 150, 200, 300, 350, 250, 300, 500]
+    }
+  }
+}
